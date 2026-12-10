@@ -14,7 +14,6 @@ Apoiado na resolução de problemas reais com tecnologia e me preparando intensa
 ---
 
 ### 🎯 Objetivos & Metas
-- 🏆 **WorldSkills:** Treinando forte para a seletiva de dezembro para garantir uma das 4 vagas de competidor.
 - ⚡ **Próximo Passo Tecnológico:** Dominar **JavaScript** para trazer dinamismo e interatividade aos meus projetos.
 - 📚 **Aprendizado Contínuo:** Evoluir constantemente no desenvolvimento Web Front-end.
 
